@@ -1,0 +1,7 @@
+- Home Page
+- Menu
+- Catering
+- Jobs Page
+- About Page
+- Location
+- Contacts
